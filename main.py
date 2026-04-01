@@ -4,17 +4,12 @@ from datetime import datetime
 import logging
 import os
 from apscheduler.schedulers.blocking import BlockingScheduler
+import config
 
 # =========================================
 # 🧩 配置区（统一管理）
 # =========================================
-DB_CONFIG = {
-    "host": "192.168.40.83",
-    "port": 3306,
-    "user": "student",
-    "password": "mlbb2026",
-    "database": "homework_db"
-}
+DB_CONFIG = config.DB_CONFIG
 
 # 时间范围（如果后续 SQL 需要可直接用）
 TIME_RANGE = {
